@@ -1,0 +1,288 @@
+{
+  "courses": [
+    {
+      "intro": {
+        "id": "5555ds1-4234gh-d44f-sdfd12",
+        "title": "Social Media Marketing Mastery",
+        "desc": "Master the skills needed to create effective social media campaigns, grow your audience, and increase engagement.",
+        "tutor": "tutor-002",
+        "level": "Advanced",
+        "duration": "6h 30m",
+        "thumbnail": "https://framerusercontent.com/images/mzul8EhjMBsNddHIvcc3L7WttY0.jpg",
+        "featured": true,
+        "listed_dates": {
+          "start_date": "2025-11-01",
+          "end_date": "2026-02-28"
+        },
+        "is_active": true
+      },
+      "category": "Marketing",
+      "modules": [
+        {
+          "id": "mod-001",
+          "title": "Building a Social Media Strategy",
+          "desc": "Learn how to plan and execute a social media strategy for brand growth.",
+          "video": "https://youtu.be/SY5X2p0Nbgk",
+          "thumbnail": "https://framerusercontent.com/images/mzul8EhjMBsNddHIvcc3L7WttY0.jpg",
+          "resources": ["resources/social-strategy-guide.pdf"]
+        },
+        {
+          "id": "mod-002",
+          "title": "Advanced Social Media Advertising",
+          "desc": "Dive into paid social media campaigns to optimize reach and conversion.",
+          "video": "https://youtu.be/SY5X2p0Nbgk",
+          "thumbnail": "https://framerusercontent.com/images/oQeyF5RjGMC5P6WIJ1WRnO0LB9s.jpg",
+          "resources": ["resources/social-media-advertising-guide.pdf"]
+        }
+      ],
+      "case_studies": [
+        {
+          "title": "Instagram Marketing Success",
+          "desc": "A case study on how a brand grew their Instagram followers by 50% in 3 months.",
+          "link": "resources/instagram-case-study.pdf"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do I need experience in social media marketing?",
+          "answer": "This course is designed for both beginners and experienced marketers. You'll learn advanced strategies, but no prior experience is required."
+        }
+      ]
+    },
+    {
+      "intro": {
+        "id": "5555ds1-4321gh-d34f-wdfd22",
+        "title": "SEO for Beginners",
+        "desc": "Learn the essentials of SEO, including on-page and off-page strategies, to improve your website’s search engine ranking.",
+        "tutor": "tutor-003",
+        "level": "Beginner",
+        "duration": "5h 10m",
+        "thumbnail": "https://framerusercontent.com/images/G8IrhjVkRLi8nTgfIPDUXFw3cE.jpg",
+        "featured": true,
+        "listed_dates": {
+          "start_date": "2025-11-01",
+          "end_date": "2025-12-31"
+        },
+        "is_active": true
+      },
+      "category": "Marketing",
+      "modules": [
+        {
+          "id": "mod-001",
+          "title": "Introduction to SEO",
+          "desc": "Understand the fundamentals of SEO, including search engine algorithms and ranking factors.",
+          "video": "https://youtu.be/SY5X2p0Nbgk",
+          "thumbnail": "https://framerusercontent.com/images/mzul8EhjMBsNddHIvcc3L7WttY0.jpg",
+          "resources": ["resources/seo-introduction-guide.pdf"]
+        },
+        {
+          "id": "mod-002",
+          "title": "Keyword Research Techniques",
+          "desc": "Learn how to find and target the right keywords to drive organic traffic.",
+          "video": "https://youtu.be/SY5X2p0Nbgk",
+          "thumbnail": "https://framerusercontent.com/images/oQeyF5RjGMC5P6WIJ1WRnO0LB9s.jpg",
+          "resources": ["resources/keyword-research-guide.pdf"]
+        }
+      ],
+      "case_studies": [
+        {
+          "title": "E-commerce SEO Strategy",
+          "desc": "A case study on how an e-commerce website improved its SEO ranking by 40% using basic SEO techniques.",
+          "link": "resources/seo-strategy-case-study.pdf"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is this course suitable for beginners?",
+          "answer": "Yes! This course is perfect for beginners with no prior SEO knowledge."
+        }
+      ]
+    },
+    {
+      "intro": {
+        "id": "5555ds1-4234gh-d44f-sdfd33",
+        "title": "PPC Advertising Advanced Techniques",
+        "desc": "Take your pay-per-click advertising skills to the next level with advanced tactics for Google Ads and Bing Ads.",
+        "tutor": "tutor-004",
+        "level": "Advanced",
+        "duration": "5h 50m",
+        "thumbnail": "https://framerusercontent.com/images/EBjOwxe6fhxAceEwmxqaGolByw.jpg",
+        "featured": true,
+        "listed_dates": {
+          "start_date": "2025-11-10",
+          "end_date": "2026-01-31"
+        },
+        "is_active": true
+      },
+      "category": "Marketing",
+      "modules": [
+        {
+          "id": "mod-001",
+          "title": "PPC Campaign Optimization",
+          "desc": "Learn advanced strategies for optimizing your PPC campaigns for maximum ROI.",
+          "video": "https://youtu.be/SY5X2p0Nbgk",
+          "thumbnail": "https://framerusercontent.com/images/mzul8EhjMBsNddHIvcc3L7WttY0.jpg",
+          "resources": ["resources/ppc-optimization-guide.pdf"]
+        },
+        {
+          "id": "mod-002",
+          "title": "Using A/B Testing in PPC",
+          "desc": "Understand how to leverage A/B testing to refine your PPC campaigns.",
+          "video": "https://youtu.be/SY5X2p0Nbgk",
+          "thumbnail": "https://framerusercontent.com/images/oQeyF5RjGMC5P6WIJ1WRnO0LB9s.jpg",
+          "resources": ["resources/ab-testing-guide.pdf"]
+        }
+      ],
+      "case_studies": [
+        {
+          "title": "PPC Campaign Success",
+          "desc": "How a small business improved PPC campaign efficiency by 30% using advanced strategies.",
+          "link": "resources/ppc-success-case-study.pdf"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Do I need prior PPC experience for this course?",
+          "answer": "Yes, this course is for intermediate to advanced users. A basic understanding of PPC advertising is required."
+        }
+      ]
+    },
+    {
+      "intro": {
+        "id": "5555ds1-4234gh-d44f-sdfd44",
+        "title": "Email Marketing Automation",
+        "desc": "Learn how to use email marketing automation to streamline campaigns and increase engagement.",
+        "tutor": "tutor-005",
+        "level": "Intermediate",
+        "duration": "4h 45m",
+        "thumbnail": "https://framerusercontent.com/images/ngfoOTbaUmgpRujigiS9hCQgMvU.jpg",
+        "featured": true,
+        "listed_dates": {
+          "start_date": "2025-11-15",
+          "end_date": "2026-01-15"
+        },
+        "is_active": true
+      },
+      "category": "Marketing",
+      "modules": [
+        {
+          "id": "mod-001",
+          "title": "Setting Up Email Automation",
+          "desc": "Learn how to set up and optimize automated email workflows for your business.",
+          "video": "https://youtu.be/SY5X2p0Nbgk",
+          "thumbnail": "https://framerusercontent.com/images/mzul8EhjMBsNddHIvcc3L7WttY0.jpg",
+          "resources": ["resources/email-automation-guide.pdf"]
+        },
+        {
+          "id": "mod-002",
+          "title": "Segmentation and Personalization",
+          "desc": "Learn how to segment your email list and personalize messages to increase engagement.",
+          "video": "https://youtu.be/SY5X2p0Nbgk",
+          "thumbnail": "https://framerusercontent.com/images/oQeyF5RjGMC5P6WIJ1WRnO0LB9s.jpg",
+          "resources": ["resources/email-segmentation-guide.pdf"]
+        }
+      ],
+      "case_studies": [
+        {
+          "title": "Automated Email Campaign Success",
+          "desc": "How a company boosted open rates by 40% with an automated email campaign.",
+          "link": "resources/email-automation-case-study.pdf"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is this course suitable for beginners?",
+          "answer": "This course is for intermediate users. A basic understanding of email marketing is recommended."
+        }
+      ]
+    },
+    {
+      "intro": {
+        "id": "5555ds1-4234gh-d44f-sdfd55",
+        "title": "Digital Marketing Analytics",
+        "desc": "Learn how to track, measure, and analyze digital marketing efforts to make data-driven decisions.",
+        "tutor": "tutor-006",
+        "level": "Intermediate",
+        "duration": "4h 20m",
+        "thumbnail": "https://framerusercontent.com/images/yf6ZhtGkMYGDXCnwS0l7wzaXgc.jpg",
+        "featured": true,
+        "listed_dates": {
+          "start_date": "2025-11-20",
+          "end_date": "2026-02-20"
+        },
+        "is_active": true
+      },
+      "category": "Marketing",
+      "modules": [
+        {
+          "id": "mod-001",
+          "title": "Introduction to Marketing Analytics",
+          "desc": "Learn how to use analytics tools to measure digital marketing campaigns.",
+          "video": "https://youtu.be/SY5X2p0Nbgk",
+          "thumbnail": "https://framerusercontent.com/images/mzul8EhjMBsNddHIvcc3L7WttY0.jpg",
+          "resources": ["resources/marketing-analytics-guide.pdf"]
+        },
+        {
+          "id": "mod-002",
+          "title": "Using Google Analytics for Marketing",
+          "desc": "Master Google Analytics to track and optimize your marketing performance.",
+          "video": "https://youtu.be/SY5X2p0Nbgk",
+          "thumbnail": "https://framerusercontent.com/images/oQeyF5RjGMC5P6WIJ1WRnO0LB9s.jpg",
+          "resources": ["resources/google-analytics-guide.pdf"]
+        }
+      ],
+      "case_studies": [
+        {
+          "title": "Analytics-Driven Campaign Success",
+          "desc": "How a marketing campaign achieved a 20% improvement in ROI through the use of digital marketing analytics.",
+          "link": "resources/analytics-case-study.pdf"
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What tools will I learn to use in this course?",
+          "answer": "You will learn to use Google Analytics and other marketing tools to track and measure your campaigns."
+        }
+      ]
+    }
+  ],
+
+  "tutors": [
+    {
+      "id": "tutor-001",
+      "name": "John Doe",
+      "occupation": "Digital Marketing Expert",
+      "bio": "John has over 10 years of experience in the digital marketing space. He specializes in SEO, PPC, and content marketing.",
+      "courses": ["course-001", "course-003"],
+      "avatar": "https://thispersondoesnotexist.com/image?1",
+      "social_links": {
+        "linkedin": "https://linkedin.com/in/johndoe",
+        "twitter": "https://twitter.com/johndoe"
+      }
+    },
+    {
+      "id": "tutor-002",
+      "name": "Jane Smith",
+      "occupation": "Marketing Strategist",
+      "bio": "With a background in business development and marketing, Jane has helped various companies achieve scalable growth through strategic marketing planning.",
+      "courses": ["course-002"],
+      "avatar": "https://thispersondoesnotexist.com/image?2",
+      "social_links": {
+        "linkedin": "https://linkedin.com/in/janesmith",
+        "twitter": "https://twitter.com/janesmith"
+      }
+    },
+    {
+      "id": "tutor-003",
+      "name": "Emily Johnson",
+      "occupation": "SEO Specialist",
+      "bio": "Emily has a passion for helping businesses improve their online presence through effective SEO strategies and techniques.",
+      "courses": ["course-004"],
+      "avatar": "https://thispersondoesnotexist.com/image?3",
+      "social_links": {
+        "linkedin": "https://linkedin.com/in/emilyjohnson",
+        "twitter": "https://twitter.com/emilyjohnson"
+      }
+    }
+  ]
+}
